@@ -1,5 +1,9 @@
 Welcome to the diffusion wiki!
 
+<h3>UNet architecture</h3>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/241c1393-6146-4926-a11c-e8abd2ce047b" />
+
+
 <h3>Samples generated while training</h3>
 <img width="600" alt="Samples generated during training per epoch" src="https://github.com/user-attachments/assets/2d2e8b67-0bd3-4d8f-9a36-de7ebe02b3e0" />
 
