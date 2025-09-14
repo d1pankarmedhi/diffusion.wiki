@@ -1,1 +1,8 @@
 Welcome to the diffusion wiki!
+
+<h3>Samples generated while training</h3>
+<img width="600" alt="Samples generated during training per epoch" src="https://github.com/user-attachments/assets/2d2e8b67-0bd3-4d8f-9a36-de7ebe02b3e0" />
+
+<h3>Diffusion Samples per timestep</h3>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/79cb5a4b-0a80-4676-8a56-1f18110b9f0d" />
+
