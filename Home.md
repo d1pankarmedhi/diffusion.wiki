@@ -10,3 +10,5 @@ Welcome to the diffusion wiki!
 <h3>Diffusion Samples per timestep</h3>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/79cb5a4b-0a80-4676-8a56-1f18110b9f0d" />
 
+<h3> Diffusion overview </h3>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f1f8de36-ae80-44dd-a228-c46197772236" />
