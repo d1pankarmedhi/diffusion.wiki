@@ -1,5 +1,12 @@
 Welcome to the diffusion wiki!
 
+<h3>Forward diffusion</h3>
+<img width="600" alt="forward-diffusion" src="https://github.com/user-attachments/assets/64ee6045-766b-43cd-9d14-d64a6bbcc0fc" />
+
+<h3>Reverse diffusion</h3>
+<img width="600" alt="reverse-diffusion" src="https://github.com/user-attachments/assets/cd5fa8d2-cd96-4182-b47e-b1fbb55a805a" />
+
+
 <h3>UNet architecture</h3>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/241c1393-6146-4926-a11c-e8abd2ce047b" />
 
