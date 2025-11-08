@@ -19,3 +19,7 @@ Welcome to the diffusion wiki!
 
 <h3> Diffusion overview </h3>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/f1f8de36-ae80-44dd-a228-c46197772236" />
+
+training
+
+<img width="900" height="590" alt="image" src="https://github.com/user-attachments/assets/1260d550-badb-417a-9bff-d2780778f138" />
