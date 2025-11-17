@@ -1,5 +1,9 @@
 Welcome to the diffusion wiki!
 
+<h3>Denoising</h3>
+<img width="600" alt="forward-diffusion" src="https://github.com/user-attachments/assets/6793593e-e3a7-4e28-8ee8-93d4e925c885" />
+
+
 <h3>Forward diffusion</h3>
 <img width="600" alt="forward-diffusion" src="https://github.com/user-attachments/assets/64ee6045-766b-43cd-9d14-d64a6bbcc0fc" />
 
